@@ -23,8 +23,6 @@ jobs:
         shell: bash
     steps:
       - uses: actions/checkout@v7.0.1
-        with:
-          persist-credentials: false
       - uses: nubjs/setup-nub@v0.6.2
         with:
           nub-version: '0.9.6'
