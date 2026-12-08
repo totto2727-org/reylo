@@ -153,6 +153,7 @@ These are development-install settings, not runtime source or upstream engine ch
 ## Fork npm publication
 
 `.github/workflows/publish.yml` runs on pushes to `main`, without a tag or release trigger.
+All active workflows (`.github/workflows/publish.yml`, `pullfrog.yml`, and `test.yml`) use latest release tags pinned by `.github/workflows/actions.lock` generated via `gh actions-lock`.
 It follows the library template's workflow structure, pinned checkout with credentials disabled, job permissions, Nix shell loading, and shared `setup-nix`, `setup-typescript`, and `publish-npm` action order.
 The template reference is [`template-vite-plus-lib@bba7ce226000366b8f20fe4bc26623f98acccc20`](https://github.com/totto2727-org/template-vite-plus-lib/tree/bba7ce226000366b8f20fe4bc26623f98acccc20).
 That revision still has a tag filter despite its main-push policy comments; this fork uses the required main-push trigger.
